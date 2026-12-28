@@ -1,6 +1,12 @@
 # Haxbyte Project TODO
 
-**Last updated:** 2026-09-05  
+**Last updated:** 2026-12-27  
+
+**Recent work (2026-12-27):**
+- ✅ Updated packages within their existing version ranges to fix Dependabot alerts (Astro 7.2.0
+  to 7.5.3, Vite 8.2.1 to 8.4.6). Build passes, and six pages rendered identically before and
+  after. Still open: `domutils` (no compatible fix yet) and alerts under the Lighthouse tool
+  `@lhci/cli`, which only runs in development and CI and needs a breaking upgrade.
 
 **Recent work (2026-09-05):**
 - ✅ Build-log template for future `/work` entries created at
